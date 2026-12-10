@@ -1,0 +1,980 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102e24">
+    <meta name="description" content="Track deposits, manage customer payments and create professional receipts with Ledger International. One purchase. No monthly software fees.">
+
+    <title>Ledger International — Every payment accounted for.</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        <span class="announcement-dot"></span>
+        Built for independent businesses worldwide.
+        <a href="#pricing">Explore pricing &rarr;</a>
+    </div>
+
+    <header class="navigation">
+        <nav class="nav-container">
+            <a href="#" class="brand" aria-label="Ledger International home">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <rect width="64" height="64" rx="15" fill="#163d30"/>
+                    <g fill="none" stroke="white" stroke-width="3"
+                       stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M32 13 13 24 32 35 51 24 32 13Z"/>
+                        <path d="M13 32 32 43 51 32"/>
+                        <path d="M13 40 32 51 51 40"/>
+                    </g>
+                </svg>
+                <div>
+                    <strong>ledger<span>.</span></strong>
+                    <small>INTERNATIONAL</small>
+                </div>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#features">Features</a>
+                <a href="#product">Product</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </div>
+
+            <div class="nav-actions">
+                <a class="button button-dark"
+                   href="https://ledger-international.netlify.app/"
+                   target="_blank" rel="noopener">
+                    Live demo &#8599;
+                </a>
+
+                <button class="menu-toggle" id="menu-toggle"
+                        aria-label="Open navigation"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+            <div class="hero-container">
+
+                <div class="hero-content">
+                    <div class="eyebrow light">
+                        <span class="status-dot"></span>
+                        FINANCIAL CLARITY FOR SMALL BUSINESSES
+                    </div>
+
+                    <h1>
+                        Every payment.<br>
+                        Every customer.<br>
+                        <em>Accounted for.</em>
+                    </h1>
+
+                    <p>
+                        Spend less time chasing payments and more time
+                        doing what you love. Ledger brings your customer
+                        deposits, outstanding balances and receipts
+                        into one beautifully simple workspace.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://ledger-international.netlify.app/"
+                           class="button button-light"
+                           target="_blank" rel="noopener">
+                            Explore live demo &#8599;
+                        </a>
+
+                        <a href="#pricing" class="button button-outline">
+                            View pricing
+                        </a>
+                    </div>
+
+                    <div class="hero-benefits">
+                        <span>✓ One-time purchase</span>
+                        <span>✓ No monthly software fees</span>
+                        <span>✓ Seven currencies</span>
+                    </div>
+                </div>
+
+                <!-- INTERACTIVE DASHBOARD PREVIEW -->
+
+                <div class="hero-visual">
+
+                    <div class="visual-label">
+                        <span class="status-dot"></span>
+                        INTERACTIVE PRODUCT PREVIEW
+                    </div>
+
+                    <div class="dashboard-preview">
+
+                        <div class="preview-topbar">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>ledger. / workspace</span>
+                            <span class="preview-profile">S</span>
+                        </div>
+
+                        <div class="preview-body">
+                            <div class="preview-heading">
+                                <div>
+                                    <small>YOUR WORKSPACE</small>
+                                    <h2>Studio North<span>.</span></h2>
+                                    <p>Illustrative business data</p>
+                                </div>
+
+                                <select id="preview-currency"
+                                        aria-label="Preview currency">
+                                    <option value="GBP">GBP £</option>
+                                    <option value="USD">USD $</option>
+                                    <option value="EUR">EUR €</option>
+                                    <option value="CAD">CAD $</option>
+                                    <option value="AUD">AUD $</option>
+                                    <option value="ZAR">ZAR R</option>
+                                    <option value="NGN">NGN ₦</option>
+                                </select>
+                            </div>
+
+                            <div class="preview-metrics">
+                                <div class="preview-metric featured">
+                                    <span>Total order value</span>
+                                    <strong data-money="12450">£12,450.00</strong>
+                                    <small>All recorded orders</small>
+                                </div>
+
+                                <div class="preview-metric">
+                                    <span>Money received</span>
+                                    <strong data-money="8750">£8,750.00</strong>
+                                    <small>Recorded payments</small>
+                                </div>
+
+                                <div class="preview-metric">
+                                    <span>Outstanding</span>
+                                    <strong data-money="3700">£3,700.00</strong>
+                                    <small>Remaining payments</small>
+                                </div>
+                            </div>
+
+                            <div class="preview-collection">
+                                <div class="collection-heading">
+                                    <strong>Payment collection</strong>
+                                    <span>70.3%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div style="width:70.3%"></div>
+                                </div>
+                            </div>
+
+                            <div class="preview-orders">
+                                <div class="preview-section-heading">
+                                    <strong>Recent orders</strong>
+                                    <span>Sample records</span>
+                                </div>
+
+                                <div class="preview-order">
+                                    <span class="customer-avatar">CW</span>
+                                    <div class="customer-info">
+                                        <strong>Charlotte Williams</strong>
+                                        <small>Custom bridal dress</small>
+                                    </div>
+                                    <div class="customer-payment">
+                                        <strong data-money="1250.50">£1,250.50</strong>
+                                        <span class="payment-status partial">Part paid</span>
+                                    </div>
+                                </div>
+
+                                <div class="preview-order">
+                                    <span class="customer-avatar lavender">JM</span>
+                                    <div class="customer-info">
+                                        <strong>James Miller</strong>
+                                        <small>Photography package</small>
+                                    </div>
+                                    <div class="customer-payment">
+                                        <strong data-money="850">£850.00</strong>
+                                        <span class="payment-status paid">Paid in full</span>
+                                    </div>
+                                </div>
+
+                                <div class="preview-order">
+                                    <span class="customer-avatar peach">AS</span>
+                                    <div class="customer-info">
+                                        <strong>Amelia Scott</strong>
+                                        <small>Wedding cake</small>
+                                    </div>
+                                    <div class="customer-payment">
+                                        <strong data-money="420">£420.00</strong>
+                                        <span class="payment-status unpaid">Unpaid</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="floating-payment">
+                        <span class="payment-check">✓</span>
+                        <div>
+                            <small>Example payment recorded</small>
+                            <strong data-money="450.25">£450.25</strong>
+                        </div>
+                    </div>
+
+                    <p class="preview-disclaimer">
+                        Fictional records. Currency preview does not convert exchange rates.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CURRENCIES -->
+
+        <section class="currency-strip">
+            <div class="section-container">
+                <p>YOUR BUSINESS. YOUR CURRENCY.</p>
+
+                <div class="currency-list">
+                    <span>🇬🇧 GBP</span>
+                    <span>🇺🇸 USD</span>
+                    <span>🇪🇺 EUR</span>
+                    <span>🇨🇦 CAD</span>
+                    <span>🇦🇺 AUD</span>
+                    <span>🇿🇦 ZAR</span>
+                    <span>🇳🇬 NGN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROBLEM -->
+
+        <section class="problem section-padding">
+            <div class="section-container problem-grid">
+
+                <div class="reveal">
+                    <span class="eyebrow">THE PROBLEM</span>
+                    <h2 class="section-title">
+                        Running a business is hard enough.
+                        <em>Tracking payments shouldn't be.</em>
+                    </h2>
+                </div>
+
+                <div class="problem-content reveal">
+                    <p>
+                        Customer deposits buried in conversations.
+                        Payment screenshots scattered across your phone.
+                        Outstanding balances written in notebooks.
+                        Hours spent trying to remember who owes what.
+                    </p>
+
+                    <p>
+                        Ledger replaces that confusion with a clear,
+                        organized record of every customer order and
+                        every payment you confirm.
+                    </p>
+
+                    <a href="#features" class="text-link">
+                        Discover a simpler way &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+
+        <section id="features" class="features section-padding">
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+                    <span class="eyebrow">EVERYTHING IN ONE PLACE</span>
+                    <h2 class="section-title">
+                        Less administration.<br>
+                        More business.
+                    </h2>
+                    <p>
+                        Practical tools designed around the way
+                        independent businesses actually work.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">01</span>
+                        <div class="feature-icon">↗</div>
+                        <h3>Deposit tracking</h3>
+                        <p>
+                            Record multiple payments against a customer
+                            order and automatically calculate the
+                            remaining balance.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">02</span>
+                        <div class="feature-icon">◎</div>
+                        <h3>Payment visibility</h3>
+                        <p>
+                            Know which orders are unpaid, partially paid,
+                            fully paid or overdue without searching
+                            through old messages.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">03</span>
+                        <div class="feature-icon">▤</div>
+                        <h3>Professional receipts</h3>
+                        <p>
+                            Create branded payment receipts and customer
+                            order statements that can be printed
+                            or saved as PDFs.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">04</span>
+                        <div class="feature-icon">◫</div>
+                        <h3>Financial reports</h3>
+                        <p>
+                            Review monthly payment activity,
+                            transaction histories and recorded
+                            order values.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">05</span>
+                        <div class="feature-icon">✉</div>
+                        <h3>Payment reminders</h3>
+                        <p>
+                            Generate personalized payment reminders
+                            and send them yourself through WhatsApp
+                            or another messaging service.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">06</span>
+                        <div class="feature-icon">↓</div>
+                        <h3>Data exports and backups</h3>
+                        <p>
+                            Export your records as CSV files and
+                            download JSON backups to restore
+                            your workspace when needed.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT SHOWCASE -->
+
+        <section id="product" class="product section-padding">
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+                    <span class="eyebrow light">MEET YOUR NEW WORKSPACE</span>
+                    <h2 class="section-title">
+                        Built to feel simple.<br>
+                        Designed to work beautifully.
+                    </h2>
+                    <p>
+                        Explore the tools that make everyday
+                        payment management easier.
+                    </p>
+                </div>
+
+                <div class="product-tabs" role="tablist"
+                     aria-label="Product screenshots">
+
+                    <button class="product-tab active"
+                            role="tab" aria-selected="true"
+                            data-product="dashboard">
+                        Dashboard
+                    </button>
+
+                    <button class="product-tab"
+                            role="tab" aria-selected="false"
+                            data-product="orders">
+                        Customer orders
+                    </button>
+
+                    <button class="product-tab"
+                            role="tab" aria-selected="false"
+                            data-product="reports">
+                        Reports
+                    </button>
+
+                    <button class="product-tab"
+                            role="tab" aria-selected="false"
+                            data-product="receipt">
+                        Receipts
+                    </button>
+                </div>
+
+                <div class="product-window reveal">
+                    <div class="product-window-bar">
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>Ledger International</span>
+                        <button id="expand-product"
+                                aria-label="Expand screenshot"
+                                hidden>
+                            &#8599;
+                        </button>
+                    </div>
+
+                    <img id="product-image"
+                         alt="Ledger International dashboard"
+                         hidden>
+
+                    <div id="product-placeholder"
+                         class="product-placeholder">
+                        <span class="eyebrow">EXPLORE THE APPLICATION</span>
+                        <h3 id="product-title">Your financial overview</h3>
+                        <p id="product-description">
+                            See recorded order values, received payments
+                            and outstanding balances in one workspace.
+                        </p>
+
+                        <a href="https://ledger-international.netlify.app/"
+                           class="button button-dark"
+                           target="_blank" rel="noopener">
+                            Open live demo &#8599;
+                        </a>
+                    </div>
+                </div>
+
+                <p class="product-caption" id="product-caption">
+                    A clear overview of your recorded customer payments.
+                </p>
+            </div>
+        </section>
+
+        <!-- BUSINESS TYPES -->
+
+        <section class="industries section-padding">
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+                    <span class="eyebrow">MADE FOR YOUR KIND OF BUSINESS</span>
+                    <h2 class="section-title">
+                        For people who create.<br>
+                        And businesses that deliver.
+                    </h2>
+                </div>
+
+                <div class="industry-grid">
+                    <article class="industry-card reveal">
+                        <span>01 / FASHION</span>
+                        <h3>Fashion designers</h3>
+                        <p>Custom clothing, bridal wear and tailoring.</p>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>02 / FOOD</span>
+                        <h3>Bakers & cake artists</h3>
+                        <p>Celebration cakes and custom food orders.</p>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>03 / CREATIVE</span>
+                        <h3>Photographers</h3>
+                        <p>Bookings, shoots and creative packages.</p>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>04 / EVENTS</span>
+                        <h3>Event professionals</h3>
+                        <p>Decorators, planners and service providers.</p>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>05 / RETAIL</span>
+                        <h3>Custom gift businesses</h3>
+                        <p>Personalized gifts and made-to-order products.</p>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>06 / SERVICES</span>
+                        <h3>Independent professionals</h3>
+                        <p>Freelancers and deposit-based service businesses.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE CALCULATOR -->
+
+        <section class="calculator-section section-padding">
+            <div class="section-container calculator-grid">
+
+                <div class="reveal">
+                    <span class="eyebrow">TRY IT YOURSELF</span>
+                    <h2 class="section-title">
+                        Know exactly<br>
+                        <em>what you're owed.</em>
+                    </h2>
+                    <p>
+                        Try a simple deposit calculation.
+                        This is the financial logic at the heart of Ledger.
+                    </p>
+                </div>
+
+                <div class="calculator-card reveal">
+                    <div class="calculator-header">
+                        <h3>Deposit calculator</h3>
+
+                        <select id="calculator-currency"
+                                aria-label="Calculator currency">
+                            <option value="GBP">GBP</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="CAD">CAD</option>
+                            <option value="AUD">AUD</option>
+                            <option value="ZAR">ZAR</option>
+                            <option value="NGN">NGN</option>
+                        </select>
+                    </div>
+
+                    <label for="order-value">Total order value</label>
+                    <div class="calculator-input">
+                        <span id="order-symbol">£</span>
+                        <input id="order-value" type="number"
+                               min="0.01" step="0.01"
+                               value="1250.50">
+                    </div>
+
+                    <label for="deposit-value">Payments received</label>
+                    <div class="calculator-input">
+                        <span id="deposit-symbol">£</span>
+                        <input id="deposit-value" type="number"
+                               min="0" step="0.01"
+                               value="450.25">
+                    </div>
+
+                    <p id="calculator-error"
+                       class="calculator-error"
+                       role="alert" hidden></p>
+
+                    <div class="calculator-result">
+                        <span>Outstanding balance</span>
+                        <strong id="calculated-balance">£800.25</strong>
+
+                        <div class="collection-heading">
+                            <span id="calculated-status">Part paid</span>
+                            <span id="calculated-percent">36%</span>
+                        </div>
+
+                        <div class="progress-track">
+                            <div id="calculated-progress"
+                                 style="width:36%"></div>
+                        </div>
+                    </div>
+
+                    <small>
+                        Illustrative calculator. No payments are processed.
+                    </small>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+
+        <section id="how-it-works" class="how-it-works section-padding">
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+                    <span class="eyebrow">GET STARTED</span>
+                    <h2 class="section-title">Simple from day one.</h2>
+                </div>
+
+                <div class="steps-grid">
+
+                    <article class="step-card reveal">
+                        <span class="step-number">01</span>
+                        <h3>Make it yours</h3>
+                        <p>
+                            Set your business name, logo,
+                            contact information and preferred currency.
+                        </p>
+                    </article>
+
+                    <article class="step-card reveal">
+                        <span class="step-number">02</span>
+                        <h3>Add your orders</h3>
+                        <p>
+                            Record customer details, agreed prices,
+                            payment deadlines and confirmed deposits.
+                        </p>
+                    </article>
+
+                    <article class="step-card reveal">
+                        <span class="step-number">03</span>
+                        <h3>Stay in control</h3>
+                        <p>
+                            Track balances, create receipts,
+                            review reports and download regular backups.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+
+        <section id="pricing" class="pricing section-padding">
+            <div class="section-container pricing-grid">
+
+                <div class="pricing-intro reveal">
+                    <span class="eyebrow light">STRAIGHTFORWARD PRICING</span>
+
+                    <h2 class="section-title">
+                        Pay once.<br>
+                        <em>Make it yours.</em>
+                    </h2>
+
+                    <p>
+                        A dedicated Ledger workspace for your business.
+                        No recurring Ledger software subscription.
+                        No complicated pricing tiers.
+                    </p>
+
+                    <div class="pricing-note">
+                        <strong>One business. One license.</strong>
+                        <p>
+                            Your purchase includes the agreed software
+                            setup and a single-business usage license.
+                            Any separate hosting or domain costs will
+                            be disclosed before purchase.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pricing-card reveal">
+                    <div class="pricing-card-top">
+                        <span class="eyebrow">BUSINESS EDITION</span>
+                        <span class="pricing-badge">ONE-TIME</span>
+                    </div>
+
+                    <h3>Ledger International</h3>
+
+                    <label for="pricing-region">Your market</label>
+
+                    <select id="pricing-region">
+                        <option value="GB">🇬🇧 United Kingdom</option>
+                        <option value="US">🇺🇸 United States</option>
+                        <option value="CA">🇨🇦 Canada</option>
+                        <option value="AU">🇦🇺 Australia</option>
+                        <option value="EU">🇪🇺 Euro area</option>
+                        <option value="ZA">🇿🇦 South Africa</option>
+                        <option value="NG">🇳🇬 Nigeria</option>
+                    </select>
+
+                    <div class="price-display">
+                        <strong id="regional-price">£149</strong>
+                        <span>one-time purchase</span>
+                    </div>
+
+                    <p id="pricing-currency-note">
+                        Pricing shown in British pounds.
+                    </p>
+
+                    <div class="pricing-divider"></div>
+
+                    <ul class="included-features">
+                        <li>✓ Personalized business workspace</li>
+                        <li>✓ Customer and deposit management</li>
+                        <li>✓ Multiple payments per order</li>
+                        <li>✓ Seven supported currencies</li>
+                        <li>✓ Branded receipts and statements</li>
+                        <li>✓ Monthly financial reports</li>
+                        <li>✓ Payment reminder generation</li>
+                        <li>✓ CSV exports and JSON backups</li>
+                        <li>✓ Mobile-friendly interface</li>
+                        <li>✓ Initial setup and onboarding</li>
+                    </ul>
+
+                    <a href="https://wa.me/2349017470956"
+                       id="purchase-button"
+                       class="button button-dark full-width"
+                       target="_blank" rel="noopener">
+                        Enquire about purchasing &#8599;
+                    </a>
+
+                    <a href="https://ledger-international.netlify.app/"
+                       class="button button-secondary full-width"
+                       target="_blank" rel="noopener">
+                        Try the live demo first
+                    </a>
+
+                    <small class="pricing-disclaimer">
+                        Enquiries do not initiate a payment.
+                        Final purchase terms are agreed before payment.
+                    </small>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA TRANSPARENCY -->
+
+        <section class="privacy-section section-padding">
+            <div class="section-container privacy-grid">
+
+                <div class="reveal">
+                    <span class="eyebrow">BUILT WITH TRANSPARENCY</span>
+                    <h2 class="section-title">
+                        Your records.<br>
+                        Your responsibility.
+                    </h2>
+                </div>
+
+                <div class="privacy-details reveal">
+
+                    <article>
+                        <h3>Local browser storage</h3>
+                        <p>
+                            Ledger stores your workspace records in
+                            your browser. It does not provide cloud
+                            synchronization or automatic online backups.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Manual payment recording</h3>
+                        <p>
+                            Ledger is a record-management tool.
+                            It does not connect to banks, verify transfers
+                            or process customer payments.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Regular backups matter</h3>
+                        <p>
+                            Download and securely store your backups.
+                            Clearing browser data or losing your device
+                            may otherwise result in lost records.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+
+        <section id="faq" class="faq section-padding">
+            <div class="section-container faq-grid">
+
+                <div class="reveal">
+                    <span class="eyebrow">GOOD TO KNOW</span>
+                    <h2 class="section-title">
+                        Frequently<br>asked questions.
+                    </h2>
+                    <p>Everything you need to know before purchasing.</p>
+                </div>
+
+                <div class="faq-list reveal">
+
+                    <details>
+                        <summary>Is Ledger a monthly subscription?</summary>
+                        <p>
+                            No. Ledger is offered as a one-time software
+                            purchase for a single business. Separate
+                            hosting or domain costs may apply if agreed.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I use Ledger outside Nigeria?</summary>
+                        <p>
+                            Yes. Ledger International supports GBP, USD,
+                            EUR, CAD, AUD, ZAR and NGN, including decimal
+                            amounts and international phone numbers.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I use multiple currencies at once?</summary>
+                        <p>
+                            Each workspace uses one selected currency.
+                            Currency changes are restricted when orders
+                            exist to prevent incorrect financial totals.
+                            Ledger does not convert exchange rates.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Does Ledger connect to my bank?</summary>
+                        <p>
+                            No. You manually record payments after
+                            confirming that you have received them.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I use Ledger on my phone?</summary>
+                        <p>
+                            Yes. The interface is designed for modern
+                            desktop and mobile browsers. Records do
+                            not automatically synchronize between devices.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I customize it with my business logo?</summary>
+                        <p>
+                            Yes. You can personalize your workspace
+                            and receipts with your business name,
+                            logo and contact information.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>What happens if I clear my browser data?</summary>
+                        <p>
+                            Locally stored records may be deleted.
+                            You should regularly download JSON backups
+                            and keep them somewhere secure.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Is Ledger accounting software?</summary>
+                        <p>
+                            Ledger is a customer deposit and payment
+                            tracking tool. It is not a replacement for
+                            full accounting, tax or bookkeeping software.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I try it before buying?</summary>
+                        <p>
+                            Absolutely. Open the live demo and explore
+                            the features using fictional customer details.
+                            Do not enter confidential information
+                            into the public demonstration.
+                        </p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+
+        <section class="final-cta">
+            <div class="section-container reveal">
+                <span class="eyebrow light">A BETTER WAY TO WORK</span>
+
+                <h2>
+                    Make room for<br>
+                    <em>what matters.</em>
+                </h2>
+
+                <p>
+                    Less confusion. Clearer payment records.
+                    More time for your business.
+                </p>
+
+                <div class="final-actions">
+                    <a href="https://ledger-international.netlify.app/"
+                       class="button button-light"
+                       target="_blank" rel="noopener">
+                        Explore Ledger &#8599;
+                    </a>
+
+                    <a href="#pricing" class="button button-outline">
+                        Get your workspace
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="section-container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="#" class="brand">
+                        <strong>ledger<span>.</span></strong>
+                    </a>
+                    <p>
+                        Every payment accounted for.<br>
+                        Built for independent businesses.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="https://ledger-international.netlify.app/"
+                       target="_blank" rel="noopener">Live demo</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="https://wa.me/2349017470956"
+                       target="_blank" rel="noopener">
+                        WhatsApp enquiries
+                    </a>
+                    <a href="https://ledger-for-business.netlify.app/"
+                       target="_blank" rel="noopener">
+                        Ledger Nigeria
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>
+                    &copy; <span id="current-year">2026</span>
+                    Ledger International.
+                </span>
+                <span>Independent business software.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCREENSHOT LIGHTBOX -->
+
+    <dialog id="image-lightbox" class="image-lightbox">
+        <button id="close-lightbox"
+                aria-label="Close screenshot">&times;</button>
+        <img id="lightbox-image" alt="Expanded product screenshot">
+    </dialog>
+
+</body>
+</html>
